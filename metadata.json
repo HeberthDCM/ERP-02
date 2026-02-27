@@ -1,0 +1,5 @@
+{
+  "name": "Avícola Renzos - Sistema de Gestión",
+  "description": "Sistema integral para la gestión de avícola, incluyendo control de caja, inventario de bandejas y gestión de permisos RBAC.",
+  "requestFramePermissions": []
+}
